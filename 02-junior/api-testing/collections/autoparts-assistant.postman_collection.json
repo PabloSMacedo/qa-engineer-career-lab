@@ -1,0 +1,82 @@
+{
+  "info": {
+    "name": "AutoParts Assistant API",
+    "_postman_id": "8fa6c9d5-33fd-4f9d-9f1d-portfolio-qa-lab",
+    "description": "Manual API test collection for search, suggestions, and cart flows.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Search Product - Valid",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/products/search",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "products",
+            "search"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"brake pad\",\n  \"category\": \"brakes\",\n  \"limit\": 2\n}"
+        }
+      }
+    },
+    {
+      "name": "Get Suggestions - Valid",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/v1/products/BP-1001/suggestions",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "products",
+            "BP-1001",
+            "suggestions"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add To Cart - Valid",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/v1/cart/items",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "v1",
+            "cart",
+            "items"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"cart_id\": \"CART-9001\",\n  \"product_id\": \"BP-1001\",\n  \"quantity\": 1\n}"
+        }
+      }
+    }
+  ]
+}
