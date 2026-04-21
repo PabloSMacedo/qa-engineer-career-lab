@@ -1,0 +1,36 @@
+{
+  "valid_search": {
+    "query": "brake pad",
+    "category": "brakes",
+    "limit": 2
+  },
+  "missing_query": {
+    "category": "brakes",
+    "limit": 2
+  },
+  "invalid_limit_low": {
+    "query": "brake pad",
+    "category": "brakes",
+    "limit": 0
+  },
+  "invalid_limit_high": {
+    "query": "brake pad",
+    "category": "brakes",
+    "limit": 25
+  },
+  "unknown_product_cart": {
+    "cart_id": "CART-9001",
+    "product_id": "UNKNOWN",
+    "quantity": 1
+  },
+  "invalid_quantity_cart": {
+    "cart_id": "CART-9001",
+    "product_id": "BP-1001",
+    "quantity": 0
+  },
+  "negative_quantity_cart": {
+    "cart_id": "CART-9001",
+    "product_id": "BP-1001",
+    "quantity": -1
+  }
+}
